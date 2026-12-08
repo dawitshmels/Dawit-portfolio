@@ -21,6 +21,6 @@ for (const project of projects) {
   }
 }
 for (const match of html.matchAll(/(?:src|href)="([^"#]+)"/g)) {
-  if (!/^(https:|mailto:|tel:)/.test(match[1])) assert(fs.existsSync(path.join(root, match[1])), match[1]);
+  if (!/^(https:|mailto:|tel:)/.test(match[1])) assert(fs.existsSync(path.join(root, match[1].split('?')[0])), match[1]);
 }
 console.log('PASS: section order, three services, project roles and media, local asset links, portrait, PDF signature, CNAME.');
