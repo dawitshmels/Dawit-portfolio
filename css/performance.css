@@ -1,0 +1,11 @@
+/* Keep the existing artwork while avoiding large repaint and mask layers. */
+.hero-target .hero-portrait>img{mask-image:none!important;-webkit-mask-image:none!important;filter:none;image-rendering:auto}
+.hero-target .hero.wrap{background-image:url('https://qcmxfoihnueeyvslxpqc.supabase.co/storage/v1/object/public/portfolio/images/optimized/hero-background-detail.webp')}
+body.hero-target{background-image:linear-gradient(#05030533,#05030533),url('https://qcmxfoihnueeyvslxpqc.supabase.co/storage/v1/object/public/portfolio/images/optimized/glass-atmosphere-detail.webp');background-attachment:scroll,scroll}
+.hero-target .section-heading,.hero-target .about-grid,.hero-target .company-list,.hero-target .contact>.wrap,.hero-target footer,.hero-target .hero-showcase .hero-project-strip.wrap{backdrop-filter:none;-webkit-backdrop-filter:none}
+.hero-target .service-card{backdrop-filter:none;-webkit-backdrop-filter:none}
+.design-slide[data-position='hidden']{visibility:hidden;display:none}
+@media(max-width:650px){.hero-target dialog{backdrop-filter:none;-webkit-backdrop-filter:none;background:#100b10f7}.hero-target .product-preview,.hero-target .motion-preview,.hero-target .video-preview{backdrop-filter:none;-webkit-backdrop-filter:none}}
+.work-updating{display:flex!important;flex-direction:column;gap:15px;text-align:center;padding:35px;color:#dec3a8;background:radial-gradient(ellipse at center,#51261c55,transparent 70%),#100a0e!important}
+.case-visual .work-updating>strong{position:static;background:none;padding:0;font-weight:500;font-size:clamp(22px,3vw,36px)}
+.updating-mark{font-size:10px;letter-spacing:4px;text-transform:uppercase;color:#b99170}.work-updating small{font-size:13px;color:#bba28e}

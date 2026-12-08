@@ -2,7 +2,7 @@
  const grid=document.querySelector('.service-grid');if(!grid)return;
  const cards=[...grid.querySelectorAll('.service-card')];if(cards.length!==3)return;
  const visuals={Apps:['images/service-apps-dodai-mockup.png','Laptop and phone mockup displaying the Dodai Commercial website'],Design:['images/service-design-thumbnail.png','Graphic design service illustration featuring a crimson campaign poster'],Motion:['images/service-motion-thumbnail.png','Motion and product promotion service illustration featuring a cinematic motorcycle']};
- cards.forEach(card=>{const preview=card.querySelector('.service-preview');const [src,alt]=visuals[card.dataset.service];const img=document.createElement('img');img.src=src;img.alt=alt;img.loading='lazy';preview.replaceChildren(img);if(card.dataset.service==='Motion'){const play=document.createElement('span');play.className='play-mark';play.textContent='▷';play.setAttribute('aria-hidden','true');preview.append(play);}});
+ cards.forEach(card=>{const preview=card.querySelector('.service-preview');const [src,alt]=visuals[card.dataset.service];const img=document.createElement('img');img.src=window.portfolioMediaURL?.(src)||src;img.alt=alt;img.loading='lazy';preview.replaceChildren(img);if(card.dataset.service==='Motion'){const play=document.createElement('span');play.className='play-mark';play.textContent='▷';play.setAttribute('aria-hidden','true');preview.append(play);}});
  let active=0,startX=0,startY=0,swiped=false;
  grid.classList.add('service-coverflow');grid.setAttribute('role','region');grid.setAttribute('aria-label','Explore three services');grid.setAttribute('aria-roledescription','carousel');
  const controls=document.createElement('div');controls.className='service-flow-controls';

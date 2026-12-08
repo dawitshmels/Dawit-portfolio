@@ -1,4 +1,4 @@
-/* Verified projects and asset paths. */
+/* Portfolio projects; motion work will be refreshed by the owner. */
 window.portfolioConfig = {
   "portrait": "images/portrait-original.jpg",
   "heroArtwork": "images/hero-artwork.png",
@@ -459,7 +459,8 @@ window.portfolioProjects = [
         "title": "Promotional film 09"
       }
     ],
-    "poster": null
+    "poster": null,
+    "updating": true
   },
   {
     "id": "motion",
@@ -520,7 +521,8 @@ window.portfolioProjects = [
         "title": "Motion graphics 10"
       }
     ],
-    "poster": "images/project-2.jpg"
+    "poster": "images/project-2.jpg",
+    "updating": true
   },
   {
     "id": "cinematic",
@@ -566,6 +568,7 @@ window.portfolioProjects = [
         "title": "Cinematic edit 08"
       }
     ],
-    "poster": null
+    "poster": null,
+    "updating": true
   }
 ];

@@ -62,3 +62,8 @@ The hero now has a prominent cream View My Portfolio card linked directly to #wo
 ### Continuous background and glass layers
 
 The lower page now uses `images/glass-atmosphere.png` as one fixed abstract background: dark sculptural glass ribbons with crimson, amber, and gold highlights. Generated with the built-in image tool; its prompt is `images/glass-atmosphere-prompt.txt`. Sections are transparent; headings, cards, companies, About, Contact, and footer sit on independently blurred translucent panels, rather than flat solid fills. The owner-supplied portrait remains unchanged. Mobile crops the same background and keeps panels inside the page frame.
+
+
+### Performance and media delivery
+
+Media uses the separate Dawit Portfolio Supabase project (`qcmxfoihnueeyvslxpqc`), in the public `portfolio` bucket. The existing Daxon application project was not modified. `js/media-manifest.js` maps original paths to optimized preview/detail WebP assets. The bucket also contains original artwork, logos, CV, and `data/portfolio.json`. The portrait uses original photo pixels with the existing alpha mask baked into one small WebP. Only active and neighboring graphics cards load image sources. Reduced backdrop filters and SVG noise limit rendering cost. Motion cards remain placeholders while the owner collects newer work. The temporary migration endpoint is disabled. Frontend files contain no service-role keys or upload credentials.
