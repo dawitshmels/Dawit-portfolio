@@ -1,0 +1,16 @@
+/* Fixed featured brands; the complete branding collection is in the portfolio. */
+.hero-target .hero-showcase .logo-marquee.wrap{display:block;position:relative;overflow:hidden;padding:58px 5% 40px}
+.logo-track{width:100%}
+.logo-group{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:center;gap:36px}
+.logo-item{display:flex;align-items:center;justify-content:center;min-width:0;height:80px}
+.logo-item img{display:block;max-width:100%;width:220px;height:80px;object-fit:contain;filter:brightness(0) invert(1)}
+.logo-item svg{display:block;width:220px;max-width:100%;height:65px;overflow:hidden}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));width:100%;max-width:1120px;margin:0 auto 36px;padding-bottom:32px;border-bottom:1px solid #ffffff20;color:#ffe2cf;text-align:center}
+.hero-stats>div{display:flex;flex-direction:column;align-items:center;gap:10px}
+.hero-stats>div+div{border-left:1px solid #ffffff20}
+.hero-stats strong{font:700 clamp(40px,4.5vw,64px)/1 'Segoe UI',Arial,sans-serif;letter-spacing:-1.5px}
+.hero-stats .stat-icon{width:32px;height:32px;color:#e9b987;margin-bottom:4px}
+.hero-stats strong span{color:#e9b987}
+.hero-stats>div>span{font:400 14px/1.3 'Segoe UI',Arial,sans-serif;letter-spacing:1px;color:#e3d0c1}
+.logo-item:nth-child(4) svg,.logo-item:nth-child(5) svg{width:78%;height:50px}
+@media(max-width:650px){.hero-target .hero-showcase .logo-marquee.wrap{padding:38px 14px 24px}.logo-group{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}.logo-item{height:46px}.logo-item img{width:100%;height:46px}.logo-item svg{width:100%;height:46px}.logo-item:nth-child(4) svg,.logo-item:nth-child(5) svg{width:78%;height:36px}.hero-stats{margin:0 auto 18px;padding-bottom:18px}.hero-stats strong{font-size:28px}.hero-stats>div>span{font-size:9px;letter-spacing:.5px}}

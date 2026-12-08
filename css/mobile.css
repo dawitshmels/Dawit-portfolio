@@ -1,0 +1,68 @@
+/* Phone layouts share a readable type scale, compact previews and clear spacing. */
+@media(max-width:650px){
+  body.hero-target{background-image:linear-gradient(#05030577,#05030577),url('../images/glass-atmosphere.png')}
+  .hero-target main>section.wrap,.hero-target .about-grid,.hero-target .contact>.wrap,.hero-target footer.wrap{width:calc(100% - 28px);max-width:none;margin-inline:auto}
+  .hero-target main>section.section{padding-block:32px}
+  .hero-target .section-heading{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:20px;border-radius:16px;margin-bottom:18px}
+  .hero-target .eyebrow{font-size:9px;line-height:1.5;letter-spacing:1.5px}
+  .hero-target .section-heading .small-note,.hero-target .section-description{font-size:12px;line-height:1.5;text-align:left;max-width:100%;margin:0}
+  .hero-target .section-description br{display:none}
+  .hero-target .services-title,.hero-target .work-heading h2,.hero-target .about h2{font-size:32px;line-height:1.06;letter-spacing:-1.2px}
+  .hero-target .service-grid{display:grid;grid-template-columns:1fr;gap:14px}
+  .hero-target .service-card{padding:15px;gap:0;border-radius:17px;box-shadow:inset 0 1px 0 #ffffff18,0 8px 20px #0002}
+  .hero-target .service-preview{height:140px;min-height:0;aspect-ratio:auto;overflow:hidden;margin-bottom:18px;border-radius:10px}
+  .hero-target .service-preview>img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
+  .hero-target .product-preview,.hero-target .motion-preview{padding:16px;position:relative}
+  .hero-target .product-type{font-size:25px;line-height:.98;letter-spacing:-.8px}
+  .hero-target .preview-label,.hero-target .preview-foot{font-size:7px;letter-spacing:1px}
+  .hero-target .preview-foot{bottom:13px;right:14px}
+  .hero-target .service-heading{display:grid;grid-template-columns:16px 1fr 20px;align-items:start;gap:6px;margin:0 0 10px}
+  .hero-target .service-heading h2{font-size:21px;line-height:1.14;letter-spacing:-.5px}
+  .hero-target .service-heading h2 br{display:none}
+  .hero-target .service-heading>span{font-size:8px;padding-top:5px}
+  .hero-target .service-heading b{font-size:19px;line-height:1.2}
+  .hero-target .service-card>p{font-size:13px;line-height:1.6;margin:0;padding-left:22px}
+  .hero-target .featured{display:grid;grid-template-columns:1fr;border-radius:17px;overflow:hidden}
+  .hero-target .feature-visual,.hero-target .feature-visual .app-preview{min-height:210px;height:210px}
+  .hero-target .feature-copy{padding:22px 19px}
+  .hero-target .feature-copy h3{font-size:30px;line-height:1.1;letter-spacing:-.9px}
+  .hero-target .feature-copy p:not(.eyebrow){font-size:13px;line-height:1.6}
+  .hero-target .feature-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+  .hero-target .feature-actions .button{min-height:44px;padding:11px 15px;font-size:12px}
+  .hero-target .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-block:20px}
+  .hero-target .filters button{min-height:42px;padding:10px;font-size:12px;border-radius:10px}
+  .hero-target .project-grid{grid-template-columns:1fr;gap:16px}
+  .hero-target .project-card{border-radius:17px;overflow:hidden;padding:12px}
+  .hero-target .project-image{height:210px;min-height:0;aspect-ratio:auto;overflow:hidden;border-radius:11px}
+  .hero-target .project-image>img{width:100%;height:100%;object-fit:contain}
+  .hero-target .project-info{padding:16px 4px 4px;gap:10px;align-items:start}
+  .hero-target .project-info h3{font-size:21px;line-height:1.15}
+  .hero-target .project-info>span{font-size:9px;letter-spacing:.5px}
+  .hero-target .project-role{font-size:12px;line-height:1.5;padding:0 4px 8px}
+  .hero-target .missing-preview,.hero-target .project-image .missing-preview{min-height:0;height:100%;padding:24px}
+  .hero-target .missing-preview strong{font-size:36px}
+  .hero-target .company-list{padding:24px 18px;gap:26px 18px;border-radius:17px}
+  .hero-target .company-list>a,.hero-target .company-list>span{font-size:17px;line-height:1.2}
+  .hero-target .company-list>.company-serif{font-size:23px}
+  .hero-target .company-list>a>span,.hero-target .company-list>span>span{font-size:8px;line-height:1.5;letter-spacing:.7px;margin-top:6px}
+  .hero-target .about-grid{padding:24px 20px;gap:23px;border-radius:17px}
+  .hero-target .about-copy .lead{font-size:20px;line-height:1.45}
+  .hero-target .about-copy p{font-size:14px;line-height:1.7}
+  .hero-target .about .button{min-height:44px;font-size:13px}
+  .hero-target .contact>.wrap{padding:25px 20px;border-radius:17px}
+  .hero-target .contact h2{font-size:clamp(34px,9vw,46px);line-height:1.08;letter-spacing:-1.4px}
+  .hero-target .contact h2 a>span{font-size:.7em}
+  .hero-target .contact-bottom{margin-top:24px;padding-top:22px;gap:16px;font-size:13px;overflow-wrap:anywhere}
+  .hero-target .socials{display:grid;grid-template-columns:1fr 1fr;gap:8px 22px;width:100%}
+  .hero-target .socials a{display:flex;align-items:center;min-height:36px;font-size:12px}
+  .hero-target footer.wrap{padding:18px 16px;gap:14px;font-size:10px;border-radius:14px}
+  .hero-target dialog{width:calc(100% - 20px);max-height:92svh;padding:18px;border-radius:17px}
+  .hero-target .dialog-top h2{font-size:25px;line-height:1.15}
+  .hero-target .project-context{font-size:13px;line-height:1.6;gap:16px}
+  .hero-target #close-dialog{min-width:44px;min-height:44px}
+  .hero-target .dialog-navigation button{min-height:44px;font-size:12px}
+  .hero-stats .stat-icon{width:25px;height:25px;margin-bottom:0}
+  .hero-stats>div{gap:8px}
+  .hero-stats strong{font-size:32px}
+  .hero-stats>div>span{font-size:11px}
+}

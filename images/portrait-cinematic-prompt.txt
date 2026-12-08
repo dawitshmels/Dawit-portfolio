@@ -1,0 +1,5 @@
+﻿Image tool: built-in image_gen, edit mode.
+Source: images/portrait-original.jpg (preserved unchanged).
+Output: images/portrait-cinematic.png.
+
+Prompt: Edit the supplied real sunglasses portrait into a 4:3 photographic website hero background. Preserve the man's identity, facial features, smile, sunglasses, curly hair, clothing, and head angle; do not invent another face or change expression. Zoom to a large head-and-shoulders crop, with the head near the top and face around 61% across. Remove the chandelier. Leave atmospheric red negative space on the left. Apply strong orange light from the left and purple/magenta rim light from the right, with a wine-red backdrop, orange/red flares at bottom left, natural skin texture, and subtle grain. No text, UI, logos, navigation, or watermark; typography is added separately in HTML.

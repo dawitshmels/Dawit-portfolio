@@ -1,0 +1,7 @@
+Generated with built-in image_gen, using hero-artwork.png as the edit target.
+
+Portrait prompt:
+Use case: background-extraction. Create an actual transparent PNG cutout of the exact man from this photo. Remove only the crimson background and light streaks outside his silhouette. Preserve his face, identity, expression, sunglasses, hair curls, beard, shirt, tie, pose, proportions and orange/magenta lighting unchanged. Keep original 4:3 canvas, original subject position and scale, with torso touching bottom edge as in original. Fine accurate hair alpha edges. No background, no text, no added objects. Do not redesign or beautify him.
+
+Background prompt:
+Use case: precise-object-edit. Remove the man entirely, including hair, glasses, face, shoulders and torso. Reconstruct only the same abstract photographic background behind him, seamless crimson/burgundy atmosphere with orange golden light blooms and diagonal soft orange light streaks on left, subtle magenta red haze on right. Preserve the existing background colors, lighting, texture, and composition as closely as possible. Full 4:3 background plate, edge to edge. No person, silhouette, objects, text, shapes, borders, or hard lines. Used as fixed full-bleed website background with portrait cutout placed separately.
