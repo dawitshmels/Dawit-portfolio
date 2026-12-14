@@ -188,7 +188,7 @@ window.portfolioProjects = [
     "kind": "Electric mobility campaigns",
     "role": "Graphic design",
     "description": "Electric mobility campaigns created for Dodai.",
-    "preview": "images/latest/dodai-design-01.jpg",
+    "preview": "images/latest/dodai-design-04.jpg",
     "media": [
       {
         "src": "images/latest/dodai-design-01.jpg",
