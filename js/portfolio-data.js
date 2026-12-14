@@ -6,8 +6,11 @@ window.portfolioConfig = {
   "homepageHighlights": [
     "daxon",
     "dodai",
+    "daxon-design",
+    "dodai-design",
+    "elevate-skill",
     "gojo",
-    "ethio-lumina",
+    "veda",
     "motion",
     "promos"
   ]
@@ -143,20 +146,110 @@ window.portfolioProjects = [
     ]
   },
   {
-    "id": "anastasia",
-    "title": "Anastasia Beauty Salon",
+    "id": "daxon-design",
+    "title": "Daxon Creative Studio",
     "category": "Design",
-    "kind": "Brand identity",
-    "role": "Brand identity & graphic design",
-    "description": "A visual identity for Anastasia Beauty Salon, presented through the existing logo, palette, and brand artwork.",
+    "kind": "Launch campaigns & academy posters",
+    "role": "Graphic design",
+    "description": "Launch campaigns & academy posters created for Daxon Creative Studio.",
+    "preview": "images/latest/daxon-design-01.png",
     "media": [
       {
-        "src": "images/branding-01.jpg",
-        "type": "image"
+        "src": "images/latest/daxon-design-01.png",
+        "type": "image",
+        "title": "DAXON Creative Studio Launch Poster"
       },
       {
-        "src": "images/branding-06.jpg",
-        "type": "image"
+        "src": "images/latest/daxon-design-02.jpg",
+        "type": "image",
+        "title": "DAXON Monday Creative Energy"
+      },
+      {
+        "src": "images/latest/daxon-design-03.png",
+        "type": "image",
+        "title": "DAXON-Interior-Design-Essentials-3x4"
+      },
+      {
+        "src": "images/latest/daxon-design-04.png",
+        "type": "image",
+        "title": "GD post"
+      },
+      {
+        "src": "images/latest/daxon-design-05.jpg",
+        "type": "image",
+        "title": "POST 1"
+      }
+    ]
+  },
+  {
+    "id": "dodai-design",
+    "title": "Dodai",
+    "category": "Design",
+    "kind": "Electric mobility campaigns",
+    "role": "Graphic design",
+    "description": "Electric mobility campaigns created for Dodai.",
+    "preview": "images/latest/dodai-design-01.jpg",
+    "media": [
+      {
+        "src": "images/latest/dodai-design-01.jpg",
+        "type": "image",
+        "title": "new year poster"
+      },
+      {
+        "src": "images/latest/dodai-design-02.jpg",
+        "type": "image",
+        "title": "TS1 Bike Poster 11"
+      },
+      {
+        "src": "images/latest/dodai-design-03.jpg",
+        "type": "image",
+        "title": "TS1 Bike Poster 3"
+      },
+      {
+        "src": "images/latest/dodai-design-04.jpg",
+        "type": "image",
+        "title": "TS1 Bike Poster 4"
+      },
+      {
+        "src": "images/latest/dodai-design-05.jpg",
+        "type": "image",
+        "title": "TS1 Bike Poster 5"
+      }
+    ]
+  },
+  {
+    "id": "elevate-skill",
+    "title": "Elevate Skill",
+    "category": "Design",
+    "kind": "Education & social campaigns",
+    "role": "Graphic design",
+    "description": "Education & social campaigns created for Elevate Skill.",
+    "preview": "images/latest/elevate-skill-01.jpg",
+    "media": [
+      {
+        "src": "images/latest/elevate-skill-01.jpg",
+        "type": "image",
+        "title": "poster-flyer-06"
+      },
+      {
+        "src": "images/latest/elevate-skill-02.jpg",
+        "type": "image",
+        "title": "social-media-15"
+      },
+      {
+        "src": "images/latest/elevate-skill-03.jpg",
+        "type": "image",
+        "title": "social-media-18"
+      },
+      {
+        "src": "images/latest/elevate-skill-04.jpg",
+        "type": "image",
+        "title": "social-media-23"
+      },
+      {
+        "src": "images/latest/elevate-skill-05.jpg",
+        "type": "image",
+        "title": "social-media-24"
       }
     ]
   },
@@ -164,249 +257,71 @@ window.portfolioProjects = [
     "id": "gojo",
     "title": "Gojo Casting",
     "category": "Design",
-    "kind": "Campaign visuals",
-    "role": "Creative direction & graphic design",
-    "description": "Campaign artwork and social graphics from my existing Gojo Casting portfolio.",
+    "kind": "Casting & social campaigns",
+    "role": "Graphic design",
+    "description": "Casting & social campaigns created for Gojo Casting.",
+    "preview": "images/latest/gojo-01.jpg",
     "media": [
       {
-        "src": "images/social-media-01.jpg",
-        "type": "image"
+        "src": "images/latest/gojo-01.jpg",
+        "type": "image",
+        "title": "social-media-01"
       },
       {
-        "src": "images/poster-flyer-01.jpg",
-        "type": "image"
+        "src": "images/latest/gojo-02.jpg",
+        "type": "image",
+        "title": "social-media-04"
+      },
+      {
+        "src": "images/latest/gojo-03.png",
+        "type": "image",
+        "title": "social-media-05"
+      },
+      {
+        "src": "images/latest/gojo-04.jpg",
+        "type": "image",
+        "title": "social-media-06"
+      },
+      {
+        "src": "images/latest/gojo-05.jpg",
+        "type": "image",
+        "title": "social-media-07"
       }
     ]
   },
   {
-    "id": "ethio-lumina",
-    "title": "Ethio Lumina",
+    "id": "veda",
+    "title": "Veda Archive",
     "category": "Design",
-    "kind": "Brand identity",
-    "role": "Brand development & graphic design",
-    "description": "Logo and visual identity work for Ethio Lumina, the company I founded.",
+    "kind": "Music & editorial posters",
+    "role": "Graphic design",
+    "description": "Music & editorial posters created for Veda Archive.",
+    "preview": "images/latest/veda-01.png",
     "media": [
       {
-        "src": "images/branding-03.jpg",
-        "type": "image"
-      }
-    ]
-  },
-  {
-    "id": "brand-studies",
-    "title": "Brand identity collection",
-    "category": "Design",
-    "kind": "Identity design",
-    "role": "Logo & visual identity design",
-    "description": "A selection of finished identity artwork from my existing portfolio.",
-    "media": [
-      {
-        "src": "images/branding-02.jpg",
-        "type": "image"
+        "src": "images/latest/veda-01.png",
+        "type": "image",
+        "title": "Jemberu - Signed VEDA"
       },
       {
-        "src": "images/branding-04.png",
-        "type": "image"
+        "src": "images/latest/veda-02.png",
+        "type": "image",
+        "title": "Kassmasse - Signed VEDA"
       },
       {
-        "src": "images/branding-05.jpg",
-        "type": "image"
+        "src": "images/latest/veda-03.png",
+        "type": "image",
+        "title": "Rophnan - Signed VEDA"
       },
       {
-        "src": "images/branding-07.png",
-        "type": "image"
+        "src": "images/latest/veda-04.png",
+        "type": "image",
+        "title": "The VEDA Archive - Play Below"
       },
       {
-        "src": "images/branding-08.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-09.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-10.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-11.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-12.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-13.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-14.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-15.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-16.png",
-        "type": "image"
-      },
-      {
-        "src": "images/branding-17.png",
-        "type": "image"
-      }
-    ]
-  },
-  {
-    "id": "posters",
-    "title": "Posters & campaign artwork",
-    "category": "Design",
-    "kind": "Graphic design",
-    "role": "Layout, typography & graphic design",
-    "description": "Poster and flyer designs for events and promotions, collected from my existing portfolio.",
-    "media": [
-      {
-        "src": "images/poster-flyer-02.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-03.png",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-04.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-05 (2).jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-06.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-07.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-08.png",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-09.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/poster-flyer-10.jpg",
-        "type": "image"
-      }
-    ]
-  },
-  {
-    "id": "social",
-    "title": "Social media design collection",
-    "category": "Design",
-    "kind": "Social design",
-    "role": "Social media graphic design",
-    "description": "Finished social media visuals and campaign layouts from my portfolio.",
-    "media": [
-      {
-        "src": "images/social-media-02.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-03.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-04.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-05.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-06.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-07.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-08.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-09.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-10.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-11.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-12.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-13.png",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-14.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-15.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-16.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-17.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-18.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-19.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-20.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-21.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-22.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-23.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-24.jpg",
-        "type": "image"
-      },
-      {
-        "src": "images/social-media-25.jpg",
-        "type": "image"
+        "src": "images/latest/veda-05.png",
+        "type": "image",
+        "title": "Wegdayit - Signed VEDA"
       }
     ]
   },
