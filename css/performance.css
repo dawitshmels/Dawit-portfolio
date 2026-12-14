@@ -1,7 +1,7 @@
 /* Keep the existing artwork while avoiding large repaint and mask layers. */
 .hero-target .hero-portrait>img{mask-image:none!important;-webkit-mask-image:none!important;filter:none;image-rendering:auto}
-.hero-target .hero.wrap{background-image:url('https://qcmxfoihnueeyvslxpqc.supabase.co/storage/v1/object/public/portfolio/images/optimized/hero-background-detail.webp')}
-body.hero-target{background-image:linear-gradient(#05030533,#05030533),url('https://qcmxfoihnueeyvslxpqc.supabase.co/storage/v1/object/public/portfolio/images/optimized/glass-atmosphere-detail.webp');background-attachment:scroll,scroll}
+.hero-target .hero.wrap{background-image:url('../images/optimized/hero-background-detail.webp')}
+body.hero-target{background-image:linear-gradient(#05030533,#05030533),url('../images/optimized/glass-atmosphere-detail.webp');background-attachment:scroll,scroll}
 .hero-target .section-heading,.hero-target .about-grid,.hero-target .company-list,.hero-target .contact>.wrap,.hero-target footer,.hero-target .hero-showcase .hero-project-strip.wrap{backdrop-filter:none;-webkit-backdrop-filter:none}
 .hero-target .service-card{backdrop-filter:none;-webkit-backdrop-filter:none}
 .design-slide[data-position='hidden']{visibility:hidden;display:none}
